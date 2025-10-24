@@ -1,0 +1,14 @@
+Bage Page       Click an element  | Update Wait Startegy
+
+Login Page      Click an element ---> Call  
+Product Page    Click an element ---> Call
+CartPage        Click an element ---> Call
+
+- Clicking an element
+- Typing text
+- Waiting for Element to load
+
+- Resusability  > Writing Once and use everywhere
+- Maintain      > Easy to Main      
+- Read          > Easy to Read
+- Scale         > Easy to Scale
